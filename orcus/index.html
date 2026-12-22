@@ -431,9 +431,9 @@
   .asset + .asset small { font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .tele { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 6px; margin: 8px 0 0; padding-top: 10px; border-top: 1px solid var(--g-line); }
   .tele div { display: grid; gap: 5px; }
-  .cmds { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
+  .cmds { grid-column: 1 / -1; display: grid; grid-template-columns: 1.4fr 1fr 0.9fr 1.1fr; gap: 5px; margin-top: 10px; }
   html.goto-armed #scene, html.goto-armed .feed { cursor: crosshair; }
-  .gcs .cmds button { padding: 8px 4px; font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+  .gcs .cmds button { padding: 8px 2px; font-size: 11px; letter-spacing: 0.02em; white-space: nowrap; text-transform: uppercase; }
   .gcs .cmds button[data-cmd="rtl"] { color: var(--g-amber); border-color: rgba(255, 184, 77, 0.45); }
   .gcs .cmds button:disabled, .gcs .gcs-quick button:disabled { opacity: 0.3; cursor: not-allowed; background: transparent; border-color: var(--g-line); color: var(--g-dim); }
   .tele dt { font: 500 9px/1 var(--mono); letter-spacing: 0.16em; color: var(--g-dim); }
